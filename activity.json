@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-06-19T02:40:37Z",
+  "updated_at": "2026-07-04T03:42:06Z",
   "commits": [
+    {
+      "hash": "a559184",
+      "type": "other",
+      "message": "Merge pull request #1 from avirgili-eclub/chore/update-portfolio-hero-visuals",
+      "repo": "whoami-virgilitech",
+      "repo_display": "Whoami Virgilitech",
+      "timestamp": "2026-07-04T00:41:57-03:00"
+    },
+    {
+      "hash": "8503943",
+      "type": "chore",
+      "message": "update portfolio hero visuals",
+      "repo": "whoami-virgilitech",
+      "repo_display": "Whoami Virgilitech",
+      "timestamp": "2026-07-04T00:36:53-03:00"
+    },
     {
       "hash": "3654e68",
       "type": "feat",
@@ -144,22 +160,6 @@
       "repo": "agendate-ya",
       "repo_display": "AgendateYa",
       "timestamp": "2026-06-07T14:36:35-03:00"
-    },
-    {
-      "hash": "789f01a",
-      "type": "feat",
-      "message": ": add GET /api/v1/admin/tenants/{tenantId}/payments with multi-role isolation and tests",
-      "repo": "agendate-ya",
-      "repo_display": "AgendateYa",
-      "timestamp": "2026-06-06T21:06:46-03:00"
-    },
-    {
-      "hash": "9e514ae",
-      "type": "feat",
-      "message": ": add GetTenantPaymentHistoryUseCase for paginated payment history read",
-      "repo": "agendate-ya",
-      "repo_display": "AgendateYa",
-      "timestamp": "2026-06-06T21:01:53-03:00"
     }
   ]
 }
