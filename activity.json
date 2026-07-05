@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-07-04T03:42:06Z",
+  "updated_at": "2026-07-05T16:02:53Z",
   "commits": [
+    {
+      "hash": "8127fb2",
+      "type": "other",
+      "message": "Merge pull request #2 from avirgili-eclub/chore/update-portfolio-hero-visuals",
+      "repo": "whoami-virgilitech",
+      "repo_display": "Whoami Virgilitech",
+      "timestamp": "2026-07-05T13:02:44-03:00"
+    },
+    {
+      "hash": "8872203",
+      "type": "fix",
+      "message": "deter avatar image saving",
+      "repo": "whoami-virgilitech",
+      "repo_display": "Whoami Virgilitech",
+      "timestamp": "2026-07-05T12:30:50-03:00"
+    },
     {
       "hash": "a559184",
       "type": "other",
@@ -144,22 +160,6 @@
       "repo": "agendate-ya-admin",
       "repo_display": "AgendateYa Admin",
       "timestamp": "2026-06-07T14:50:38-03:00"
-    },
-    {
-      "hash": "01da5fb",
-      "type": "fix",
-      "message": ": map billing status labels",
-      "repo": "agendate-ya-admin",
-      "repo_display": "AgendateYa Admin",
-      "timestamp": "2026-06-07T14:43:52-03:00"
-    },
-    {
-      "hash": "854cbfd",
-      "type": "other",
-      "message": "Merge pull request #79 from avirgili-eclub/feat/manual-billing-payment",
-      "repo": "agendate-ya",
-      "repo_display": "AgendateYa",
-      "timestamp": "2026-06-07T14:36:35-03:00"
     }
   ]
 }
