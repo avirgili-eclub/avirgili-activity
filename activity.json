@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T23:07:12Z",
+  "updated_at": "2026-12-27T23:08:43Z",
   "commits": [
+    {
+      "hash": "4e1650d",
+      "type": "feat",
+      "message": ": replace Basic with Individual and restructure plans",
+      "repo": "agendateya-landing",
+      "repo_display": "Veinticuatro7 Website",
+      "timestamp": "2026-12-27T20:08:28-03:00"
+    },
+    {
+      "hash": "3c54cde",
+      "type": "other",
+      "message": "Merge remote-tracking branch origin/dev into dev",
+      "repo": "agendateya-landing",
+      "repo_display": "Veinticuatro7 Website",
+      "timestamp": "2026-12-27T20:08:28-03:00"
+    },
     {
       "hash": "1709c71",
       "type": "other",
@@ -32,6 +48,22 @@
       "repo": "agendate-ya",
       "repo_display": "AgendateYa",
       "timestamp": "2026-12-27T16:51:09-03:00"
+    },
+    {
+      "hash": "b448dbb",
+      "type": "feat",
+      "message": ": add aura glows, depth and scroll-driven agenda animation",
+      "repo": "agendateya-landing",
+      "repo_display": "Veinticuatro7 Website",
+      "timestamp": "2026-10-17T22:34:56-03:00"
+    },
+    {
+      "hash": "940b7f9",
+      "type": "fix",
+      "message": ": make home-section links work from other pages",
+      "repo": "agendateya-landing",
+      "repo_display": "Veinticuatro7 Website",
+      "timestamp": "2026-10-17T22:34:56-03:00"
     },
     {
       "hash": "8127fb2",
@@ -128,38 +160,6 @@
       "repo": "whoami-virgilitech",
       "repo_display": "Whoami Virgilitech",
       "timestamp": "2026-06-11T16:17:03-03:00"
-    },
-    {
-      "hash": "a760ab6",
-      "type": "other",
-      "message": "Merge pull request #18 from avirgili-eclub/dev",
-      "repo": "agendateya-landing",
-      "repo_display": "Veinticuatro7 Website",
-      "timestamp": "2026-06-11T00:49:00-03:00"
-    },
-    {
-      "hash": "73595b6",
-      "type": "feat",
-      "message": ": add product event tracking",
-      "repo": "agendateya-landing",
-      "repo_display": "Veinticuatro7 Website",
-      "timestamp": "2026-06-11T00:44:46-03:00"
-    },
-    {
-      "hash": "8d68e49",
-      "type": "fix",
-      "message": "remove pricing card ring offset gap",
-      "repo": "agendateya-landing",
-      "repo_display": "Veinticuatro7 Website",
-      "timestamp": "2026-06-11T00:31:59-03:00"
-    },
-    {
-      "hash": "1103983",
-      "type": "feat",
-      "message": ": make upcoming classes clickable in subscription detail",
-      "repo": "agendate-ya-admin",
-      "repo_display": "AgendateYa Admin",
-      "timestamp": "2026-06-09T13:37:49-03:00"
     }
   ]
 }
