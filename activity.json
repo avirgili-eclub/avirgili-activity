@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T23:08:43Z",
+  "updated_at": "2026-12-27T23:13:01Z",
   "commits": [
+    {
+      "hash": "8a8430f",
+      "type": "other",
+      "message": "Merge pull request #19 from avirgili-eclub/dev",
+      "repo": "agendateya-landing",
+      "repo_display": "Veinticuatro7 Website",
+      "timestamp": "2026-12-27T20:12:45-03:00"
+    },
     {
       "hash": "4e1650d",
       "type": "feat",
@@ -152,14 +160,6 @@
       "repo": "agendate-ya",
       "repo_display": "AgendateYa",
       "timestamp": "2026-06-16T13:51:44-03:00"
-    },
-    {
-      "hash": "2fcda50",
-      "type": "fix",
-      "message": "update ucash ai project url",
-      "repo": "whoami-virgilitech",
-      "repo_display": "Whoami Virgilitech",
-      "timestamp": "2026-06-11T16:17:03-03:00"
     }
   ]
 }
