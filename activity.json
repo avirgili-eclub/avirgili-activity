@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T23:13:01Z",
+  "updated_at": "2026-12-27T23:29:01Z",
   "commits": [
+    {
+      "hash": "a35fb1b",
+      "type": "fix",
+      "message": ": replace removed cloudflare/pages-action with wrangler",
+      "repo": "agendateya-landing",
+      "repo_display": "Veinticuatro7 Website",
+      "timestamp": "2026-12-27T20:28:45-03:00"
+    },
     {
       "hash": "8a8430f",
       "type": "other",
@@ -152,14 +160,6 @@
       "repo": "agendate-ya",
       "repo_display": "AgendateYa",
       "timestamp": "2026-06-16T14:08:53-03:00"
-    },
-    {
-      "hash": "b2f65de",
-      "type": "fix",
-      "message": ": confirm completed booking when model returns empty content after tool call",
-      "repo": "agendate-ya",
-      "repo_display": "AgendateYa",
-      "timestamp": "2026-06-16T13:51:44-03:00"
     }
   ]
 }
