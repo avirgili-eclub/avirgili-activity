@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T23:31:24Z",
+  "updated_at": "2026-12-28T00:50:20Z",
   "commits": [
+    {
+      "hash": "13277bb",
+      "type": "other",
+      "message": "Merge pull request #84 from avirgili-eclub/feat/client-payments",
+      "repo": "agendate-ya",
+      "repo_display": "AgendateYa",
+      "timestamp": "2026-12-27T21:50:04-03:00"
+    },
     {
       "hash": "1762ab5",
       "type": "other",
@@ -24,6 +32,14 @@
       "repo": "agendateya-landing",
       "repo_display": "Veinticuatro7 Website",
       "timestamp": "2026-12-27T20:12:45-03:00"
+    },
+    {
+      "hash": "e38be24",
+      "type": "other",
+      "message": "Merge branch dev into feat/client-payments",
+      "repo": "agendate-ya",
+      "repo_display": "AgendateYa",
+      "timestamp": "2026-12-27T20:11:26-03:00"
     },
     {
       "hash": "4e1650d",
@@ -64,6 +80,22 @@
       "repo": "agendate-ya-admin",
       "repo_display": "AgendateYa Admin",
       "timestamp": "2026-12-27T19:12:04-03:00"
+    },
+    {
+      "hash": "2d5428b",
+      "type": "feat",
+      "message": ": add cash summary of client payments",
+      "repo": "agendate-ya",
+      "repo_display": "AgendateYa",
+      "timestamp": "2026-12-27T18:57:36-03:00"
+    },
+    {
+      "hash": "ee71467",
+      "type": "feat",
+      "message": ": record membership payments and renewals",
+      "repo": "agendate-ya",
+      "repo_display": "AgendateYa",
+      "timestamp": "2026-12-27T18:43:29-03:00"
     },
     {
       "hash": "b4f811d",
@@ -128,38 +160,6 @@
       "repo": "agendate-ya",
       "repo_display": "AgendateYa",
       "timestamp": "2026-06-18T23:40:26-03:00"
-    },
-    {
-      "hash": "e56d53a",
-      "type": "feat",
-      "message": ": auto-enable WhatsApp reminder channel on template approval",
-      "repo": "agendate-ya",
-      "repo_display": "AgendateYa",
-      "timestamp": "2026-06-18T23:31:50-03:00"
-    },
-    {
-      "hash": "373a739",
-      "type": "other",
-      "message": "Merge pull request #81 from avirgili-eclub/dev",
-      "repo": "agendate-ya",
-      "repo_display": "AgendateYa",
-      "timestamp": "2026-06-16T18:38:00-03:00"
-    },
-    {
-      "hash": "e52f817",
-      "type": "fix",
-      "message": ": reconcile reminder template stuck in NOT_INITIATED when it already exists at provider",
-      "repo": "agendate-ya",
-      "repo_display": "AgendateYa",
-      "timestamp": "2026-06-16T17:55:27-03:00"
-    },
-    {
-      "hash": "5fdb7ea",
-      "type": "docs",
-      "message": ": document intentional last-write-wins in ToolOutcomeHolder",
-      "repo": "agendate-ya",
-      "repo_display": "AgendateYa",
-      "timestamp": "2026-06-16T14:32:31-03:00"
     }
   ]
 }
