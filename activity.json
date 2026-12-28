@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-28T00:50:20Z",
+  "updated_at": "2026-12-28T00:55:44Z",
   "commits": [
+    {
+      "hash": "6b98d90",
+      "type": "other",
+      "message": "Merge pull request #85 from avirgili-eclub/fix/tenant-isolation",
+      "repo": "agendate-ya",
+      "repo_display": "AgendateYa",
+      "timestamp": "2026-12-27T21:55:30-03:00"
+    },
     {
       "hash": "13277bb",
       "type": "other",
@@ -82,6 +90,14 @@
       "timestamp": "2026-12-27T19:12:04-03:00"
     },
     {
+      "hash": "a24c4de",
+      "type": "fix",
+      "message": ": only store and delete image keys owned by the tenant",
+      "repo": "agendate-ya",
+      "repo_display": "AgendateYa",
+      "timestamp": "2026-12-27T19:04:58-03:00"
+    },
+    {
       "hash": "2d5428b",
       "type": "feat",
       "message": ": add cash summary of client payments",
@@ -144,22 +160,6 @@
       "repo": "whoami-virgilitech",
       "repo_display": "Whoami Virgilitech",
       "timestamp": "2026-07-04T00:41:57-03:00"
-    },
-    {
-      "hash": "8503943",
-      "type": "chore",
-      "message": "update portfolio hero visuals",
-      "repo": "whoami-virgilitech",
-      "repo_display": "Whoami Virgilitech",
-      "timestamp": "2026-07-04T00:36:53-03:00"
-    },
-    {
-      "hash": "3654e68",
-      "type": "feat",
-      "message": ": auto-enable WhatsApp reminder channel on template approval",
-      "repo": "agendate-ya",
-      "repo_display": "AgendateYa",
-      "timestamp": "2026-06-18T23:40:26-03:00"
     }
   ]
 }
